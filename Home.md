@@ -3,3 +3,5 @@ There will be listed a links for laboratory works material
 ### Lab 01 materials
 * ODE - http://mathprofi.ru/metody_eilera_i_runge_kutty.html
 * System of ODE - http://nickolay.info/study/methods/05.html
+### Lab 02 materials
+* Runge-Kutta - http://nickolay.info/study/methods/05.html
