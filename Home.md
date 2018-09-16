@@ -5,3 +5,5 @@ There will be listed a links for laboratory works material
 * System of ODE - http://nickolay.info/study/methods/05.html
 ### Lab 02 materials
 * Runge-Kutta - http://nickolay.info/study/methods/05.html
+### Lab 03 materials
+* Adams prognosis-correction method - https://studfiles.net/preview/6063784/page:4/
