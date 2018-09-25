@@ -7,3 +7,4 @@ There will be listed a links for laboratory works material
 * Runge-Kutta - http://nickolay.info/study/methods/05.html
 ### Lab 03 materials
 * Adams prognosis-correction method - https://studfiles.net/preview/6063784/page:4/
+* Standard prognosis-correction method - https://en.wikipedia.org/wiki/Predictor%E2%80%93corrector_method
