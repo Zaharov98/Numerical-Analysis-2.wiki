@@ -9,3 +9,5 @@ There will be listed a links for laboratory works material
 * Adams prognosis-correction method - https://studfiles.net/preview/6063784/page:4/
 * Adams prognosis-correction method in English - https://en.wikiversity.org/wiki/Adams-Bashforth_and_Adams-Moulton_methods
 * Standard prognosis-correction method - https://en.wikipedia.org/wiki/Predictor%E2%80%93corrector_method
+### Lab 05 materials
+* Finite difference method - https://docplayer.ru/43636003-Priblizhennye-metody-resheniya-kraevyh-zadach-dlya-obyknovennyh-differencialnyh-uravneniy-uravneniy-s-chastnymi-proizvodnymi-i-integralnyh-uravneniy.html
