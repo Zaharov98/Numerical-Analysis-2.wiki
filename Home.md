@@ -11,3 +11,5 @@ There will be listed a links for laboratory works material
 * Standard prognosis-correction method - https://en.wikipedia.org/wiki/Predictor%E2%80%93corrector_method
 ### Lab 05 materials
 * Finite difference method - https://docplayer.ru/43636003-Priblizhennye-metody-resheniya-kraevyh-zadach-dlya-obyknovennyh-differencialnyh-uravneniy-uravneniy-s-chastnymi-proizvodnymi-i-integralnyh-uravneniy.html
+### Lab 06 materials
+* Fredholm integral equation of second kind by simpson quadrature formula - (page 583) http://info.alnam.ru/book_calc2.php?id=131
