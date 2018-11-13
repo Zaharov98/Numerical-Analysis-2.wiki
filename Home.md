@@ -13,3 +13,4 @@ There will be listed a links for laboratory works material
 * Finite difference method - https://docplayer.ru/43636003-Priblizhennye-metody-resheniya-kraevyh-zadach-dlya-obyknovennyh-differencialnyh-uravneniy-uravneniy-s-chastnymi-proizvodnymi-i-integralnyh-uravneniy.html
 ### Lab 06 materials
 * Fredholm integral equation of second kind by simpson quadrature formula - (page 583) http://info.alnam.ru/book_calc2.php?id=131
+* Volterra integral equation by trapezium quadrature formula (page 6) - https://kpfu.ru/staff_files/F1925074536/0_NMEQ_18_01_2017.pdf
